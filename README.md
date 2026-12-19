@@ -25,7 +25,7 @@ POST: Add a new book to the system
 ## /books {id}
 GET: Get a book by thier
 PUT: Update a book by its ID
-DELETE: Delete a book by its ID
+DELETE: Delete a book by its ID(check if th user still has an issue book)&& {is there any fine/penalty to be collected}
 
 ## /books/issued/withFine
 GET: Get all issued books with thier fine amount
@@ -42,6 +42,10 @@ GET: Get all issued books with thier fine amount
 
 ## Commands:
 npm init
+npm i express
+npm i nodemon --save-dev
+
+to restore node_modules and package-lock.json --> npm i/npm install
 
 commiting by aakansha 
 
